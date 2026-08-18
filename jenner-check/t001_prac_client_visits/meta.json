@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_prac_client_visits",
+  "source_file": "main_code.sas",
+  "source_blob_sha": "df1c793b951b734af93e038e09f4dbf5363a78fa",
+  "source_commit": "bc85e2a59acf4de82ddd41d318c0a5a107e0880d",
+  "notes": "Joins a practitioner table and a client-visit table, filters to active practitioners with a start date on/after 1 Oct 2020 in two CHSA areas, prints the matched visits, then reports a frequency count grouped by practitioner. The two PROC IMPORT steps (hardcoded Windows OneDrive CSV paths) were replaced with inline DATA steps carrying freshly-fabricated synthetic rows in the same column layout as the original prac_detail.csv / client_detail.csv schema -- no row data from the repo's actual CSVs was reused, out of caution around the dataset's provenance (see run log). The trailing `FOOTNOTE \"\";` that originally sat inside the second PROC SQL block (before its SELECT) was moved to a standalone global FOOTNOTE; statement immediately before that PROC SQL step -- functionally identical in real SAS, and a workaround for a Jenner parser gap filed separately as a regression test (FOOTNOTE, unlike TITLE, is not accepted mid-PROC-SQL). Join/filter/report logic is otherwise unchanged from the author's script."
+}

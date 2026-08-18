@@ -1,0 +1,14 @@
+                          List of Unique Patients Visiting Active Practitioners After Sep 2020
+
+  Obs  ServeDate  Practitioner  Status  Client_id  Client_number
+    1  05DEC2020          6001  A       B                 200102
+    2  04OCT2020          6005  A       E                 200105
+    3  16NOV2020          6005  A       F                 200106
+    4  24DEC2020          6005  A       H                 200108
+
+                                                Grouped by Practitioner
+
+Practitioner  Frequency
+------------  ---------
+        6001          1
+        6005          3

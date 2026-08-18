@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA df_prac
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote df_prac (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA df_client
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote df_client (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table finalanswer created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=WORK.finalanswer
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
